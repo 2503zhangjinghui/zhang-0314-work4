@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="每日鲜榨橙汁">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e6f2e6"/>
+      <stop offset="0.55" stop-color="#f6f6e8"/>
+      <stop offset="1" stop-color="#fcf1db"/>
+    </linearGradient>
+    <linearGradient id="juice" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffc752"/>
+      <stop offset="0.55" stop-color="#ffa62e"/>
+      <stop offset="1" stop-color="#f28416"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.62"/>
+      <stop offset="0.45" stop-color="#ffffff" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.5"/>
+    </linearGradient>
+    <linearGradient id="straw" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f78e6c"/>
+      <stop offset="1" stop-color="#e35c3b"/>
+    </linearGradient>
+    <radialGradient id="shadow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#4f7a58" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#4f7a58" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="cupClip">
+      <path d="M215 118 L385 118 L366 326 Q363 344 347 344 L253 344 Q237 344 234 326 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- 背景 -->
+  <rect width="600" height="400" fill="url(#bg)"/>
+  <circle cx="78" cy="72" r="52" fill="#ffffff" opacity="0.5"/>
+  <circle cx="528" cy="56" r="34" fill="#ffffff" opacity="0.45"/>
+  <circle cx="545" cy="310" r="66" fill="#ffb72e" opacity="0.13"/>
+  <circle cx="52" cy="330" r="48" fill="#8fc39a" opacity="0.16"/>
+  <g fill="#ffffff" opacity="0.55">
+    <circle cx="120" cy="180" r="5"/>
+    <circle cx="150" cy="132" r="3"/>
+    <circle cx="480" cy="196" r="5"/>
+    <circle cx="452" cy="252" r="3"/>
+    <circle cx="500" cy="330" r="4"/>
+  </g>
+
+  <!-- 桌面投影 -->
+  <ellipse cx="300" cy="348" rx="132" ry="17" fill="url(#shadow)"/>
+
+  <!-- 吸管 -->
+  <g transform="rotate(17 330 130)">
+    <rect x="322" y="42" width="20" height="150" rx="10" fill="url(#straw)"/>
+    <path d="M322 62 H342 M322 76 H342 M322 90 H342" stroke="#ffffff" stroke-opacity="0.55" stroke-width="4"/>
+  </g>
+
+  <!-- 杯身 -->
+  <path d="M215 118 L385 118 L366 326 Q363 344 347 344 L253 344 Q237 344 234 326 Z" fill="url(#glass)" stroke="#ffffff" stroke-width="5" stroke-linejoin="round"/>
+
+  <!-- 果汁 -->
+  <g clip-path="url(#cupClip)">
+    <rect x="205" y="178" width="190" height="170" fill="url(#juice)"/>
+    <ellipse cx="300" cy="178" rx="92" ry="13" fill="#ffd571"/>
+    <ellipse cx="300" cy="178" rx="78" ry="9" fill="#ffe9ab" opacity="0.75"/>
+
+    <!-- 冰块 -->
+    <g fill="#ffffff" fill-opacity="0.36" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2">
+      <rect x="250" y="196" width="54" height="54" rx="10" transform="rotate(-14 277 223)"/>
+      <rect x="302" y="216" width="50" height="50" rx="10" transform="rotate(12 327 241)"/>
+      <rect x="262" y="255" width="46" height="46" rx="9" transform="rotate(8 285 278)"/>
+    </g>
+
+    <!-- 杯身高光 -->
+    <rect x="232" y="160" width="15" height="146" rx="7" fill="#ffffff" opacity="0.38" transform="rotate(1.6 240 233)"/>
+    <rect x="356" y="196" width="7" height="92" rx="3.5" fill="#ffffff" opacity="0.28" transform="rotate(1.6 360 242)"/>
+
+    <!-- 气泡 -->
+    <g fill="#fff5d6" opacity="0.75">
+      <circle cx="300" cy="300" r="5"/>
+      <circle cx="328" cy="284" r="3.5"/>
+      <circle cx="274" cy="316" r="3"/>
+      <circle cx="338" cy="312" r="2.5"/>
+      <circle cx="260" cy="290" r="2.5"/>
+    </g>
+  </g>
+
+  <!-- 杯口 -->
+  <ellipse cx="300" cy="118" rx="85" ry="14" fill="#ffffff" fill-opacity="0.55" stroke="#ffffff" stroke-width="4"/>
+
+  <!-- 薄荷叶 -->
+  <g transform="translate(238 112) rotate(-28)">
+    <path d="M0 0 C14 -22 40 -26 54 -14 C42 6 16 12 0 0 Z" fill="#5eaa70"/>
+    <path d="M4 -2 C18 -8 32 -12 47 -14" fill="none" stroke="#e8f6e6" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(268 108) rotate(-6)">
+    <path d="M0 0 C10 -20 34 -26 50 -18 C40 2 16 10 0 0 Z" fill="#7fc489"/>
+    <path d="M4 -3 C16 -8 30 -14 43 -17" fill="none" stroke="#eef9ea" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
+
+  <!-- 橙片 -->
+  <g transform="rotate(8 384 108)">
+    <circle cx="384" cy="108" r="46" fill="#f08a1c"/>
+    <circle cx="384" cy="108" r="41" fill="#ffd67e"/>
+    <circle cx="384" cy="108" r="35" fill="#ffb43c"/>
+    <g stroke="#fff1c8" stroke-width="3.2" stroke-linecap="round">
+      <path d="M384 108 L384 75"/>
+      <path d="M384 108 L407 84"/>
+      <path d="M384 108 L417 108"/>
+      <path d="M384 108 L407 132"/>
+      <path d="M384 108 L384 141"/>
+      <path d="M384 108 L361 132"/>
+      <path d="M384 108 L351 108"/>
+      <path d="M384 108 L361 84"/>
+    </g>
+    <circle cx="384" cy="108" r="6" fill="#fff3d0"/>
+    <path d="M354 84 C368 66 398 66 412 80" fill="none" stroke="#ffffff" stroke-opacity="0.55" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <!-- 小装饰 -->
+  <path d="M188 96 l6 12 12 5 -12 5 -6 12 -6 -12 -12 -5 12 -5 z" fill="#ffd15c"/>
+  <path d="M452 274 l4 8 8 3 -8 3 -4 8 -4 -8 -8 -3 8 -3 z" fill="#8fc39a" opacity="0.7"/>
+</svg>
